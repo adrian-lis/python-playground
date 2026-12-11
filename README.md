@@ -5,9 +5,8 @@ My personal repository for learning Python and experimenting with code.
 ## Contents
 
 - `docs/` — Learning notes and documentation
-- `exercises/` — Practice exercises
+- `exercises/` — Practice and learning
 - `experiments/` — Experiments and tests
-- `projects/` — Small projects
 - `scripts/` — Useful Python scripts
 
 ## Goals
@@ -15,12 +14,12 @@ My personal repository for learning Python and experimenting with code.
 - Learn Python fundamentals
 - Practice writing clean, readable code
 - Build small projects and useful scripts
-- Learn `playwright` and `pytest` libraries
 
 ## Progress
 
-Currently learning Python fundamentals and practicing with small programs.
+Currently learning Python fundamentals, practicing with small programs and experimenting.
 
-## Notes
+---
 
-This repository is a work in progress. Its structure and contents may change as I learn.
+> [!Note]
+> This repository is a work in progress. Its structure and contents may change as I learn.
